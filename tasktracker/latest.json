@@ -1,11 +1,11 @@
 {
-  "version": "0.7.2",
-  "notes": "TaskTracker v0.7.2",
-  "pub_date": "2026-10-21T11:57:15Z",
+  "version": "0.7.3",
+  "notes": "TaskTracker v0.7.3",
+  "pub_date": "2026-12-08T11:39:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVWNYY2pNckU4L1ZUdE1lZlY1SUprdlU1VkFlaWMzRmVzSzBtZ3ZTcU92MWJUcnQ0Ky9VN1A5UWVkLzJLRVpSanNlM0RsTzJlTEdnd3pINEM3WFZhR05MRkFPOFdWSkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTgzNzk2CWZpbGU6VGFza1RyYWNrZXJfMC43LjJfeDY0LXNldHVwLmV4ZQpwb21Zdlk5c2NvVWxtYy94N2NKQ3A2RDlGZkp2YWVnY3k3Tk1uNlJsWW5EWThtcWdDN2xFOWpQQjVmQzJ3QUp2MnhRRnpVakVJdGFWczBpNExpU25DUT09Cg==",
-      "url": "https://github.com/RedBilled/Releases/releases/download/tasktracker-v0.7.2/TaskTracker_0.7.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVWNYY2pNckU4L2U2STZzWjI1c0NZK2xjK1BoUEE4MEVpbFBPczdYcHcyQTU5U1phbTl1U3c0VWh4bXZlRzhmd1pMT1JWcEgzTmhLeFNmNjdaOERYWVlGZWg3K0VEV1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5OTQwCWZpbGU6VGFza1RyYWNrZXJfMC43LjNfeDY0LXNldHVwLmV4ZQp0ZWN3d1p6UFIyV2NFWXIwRGVJQnNhZlVpZkY2WGpFaUt0K1hNSmxMSFo3TDMvTGZsTUJnODhWTUtYNDRUUmNhVHhpNERnWEJIaVY1WXdZcXBBNjBEUT09Cg==",
+      "url": "https://github.com/RedBilled/Releases/releases/download/tasktracker-v0.7.3/TaskTracker_0.7.3_x64-setup.exe"
     }
   }
 }
