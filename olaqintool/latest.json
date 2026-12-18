@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
-  "notes": "OlaqinTool v0.9.0",
-  "pub_date": "2026-12-16T10:15:41Z",
+  "version": "0.9.1",
+  "notes": "OlaqinTool v0.9.1",
+  "pub_date": "2026-12-18T18:41:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3BtKzV4SE9HLzMvaldxZWdYVEFlZzBna1ZleFJUVEtnRHAveUt2cUNpRWNHR3NWUFpvTkhvTmNNSFNncVU1S3B1aGtxL0l6eXVwWlJJQXJsbWFiQmJJWFA1N3c2MkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE2MTIzCWZpbGU6T2xhcWluVG9vbF8wLjkuMF94NjQtc2V0dXAuZXhlCmNlYXZzL2VkbmNFYi9yZTVNSFBZdkpQN2IzUDZ1T3g5Ry9XQmttL2x4d3ROaGVhYUpnalVxdFEvRkplRXBWREY3QTVpTXFZcXozZGpRQXZNd2VxTEJnPT0K",
-      "url": "https://github.com/RedBilled/releases/releases/download/olaqintool-v0.9.0/OlaqinTool_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3BtKzV4SE9HLzFsdEgvR1FZRkExY3RCZTVRUUdFcUpjZ09RaldLNU0vYy8wSFB6S3hoM1ZBUXJGNHJJZkhqQjVRMkYxeFNIOTBHdVlMd1hxckh1VGxtQ2VWYWN0UGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjE5MjYxCWZpbGU6T2xhcWluVG9vbF8wLjkuMV94NjQtc2V0dXAuZXhlCkZTbFFKM1kvUmNaQU1KZDVEeDVyMkNzQi9NUUo0VWhDd0NrRk1vNjFwVm9DQjI0T3YrNHNxbXNmNCt6UUsvWVRBZzlwWTRFQ0lYeVQrVGpSdnFYNURBPT0K",
+      "url": "https://github.com/RedBilled/releases/releases/download/olaqintool-v0.9.1/OlaqinTool_0.9.1_x64-setup.exe"
     }
   }
 }
