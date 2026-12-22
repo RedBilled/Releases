@@ -1,19 +1,19 @@
 {
-  "version": "1.1.1",
-  "notes": "### Ajouté\n\n- Alertes de surconsommation : un réglage de Paramètres › Alertes les écrit aussi dans\n  un journal par groupe de comptes, que des sessions de pilotage peuvent relayer sur un\n  téléphone. Coupé par défaut ; sans fichier de groupes sur le poste, rien n'est écrit.\n\n### Modifié\n\n- Le clic droit n'ouvre plus le menu de navigateur (Retour, Recharger, Imprimer…) dans\n  les fenêtres de l'application. Les champs de saisie gardent le leur, pour copier et\n  coller.\n\n### Sécurité\n\n- Dépendances mises à jour : `serde_json` et `react-router`, dont des failles connues\n  sont corrigées.",
-  "pub_date": "2026-12-22T10:40:00Z",
+  "version": "1.1.2",
+  "notes": "### Corrigé\n\n- Une question ou une permission en attente n'est plus notifiée une fois par compte\n  suivi quand plusieurs comptes partagent le même dossier de sessions. Elle l'est une\n  seule fois, au nom du compte qui travaille.",
+  "pub_date": "2026-12-22T18:45:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTFh5Wml2TEtPemc2MVh1Y1Z1UGlCSkNocG1nOHNPblZjeG9UUUdjdmlhY2hnY0tFNk5Db0xYVldpcFU1Vi9rSmZOUUdDM29lYUx3V2lGY0pYY0NJZ3ROdml3dUZwN1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM1OTM0CWZpbGU6Q2xhdWRlVXNhZ2VUcmFja2VyXzEuMS4xX3g2NC1zZXR1cC5leGUKNVJYMXdrQ3VNYnRqNGc0bEppZ2NPVzlRQ2pzWUxVeWI0NngyaEFIb3dvRmp6QkJRQ2FMNEI1UDlSSFRaeGdNMjNWbVY3N2UyLytEbGFubUhWa1pIRHc9PQo=",
-      "url": "https://github.com/RedBilled/releases/releases/download/claudeusagetracker-v1.1.1/ClaudeUsageTracker_1.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTFh5Wml2TEtPems0bmwvbmlVbmVXYUF5ZzZMdm1FODd4cFVCMnY5cS9hUzJBL0VYcGgyUUJXbS84MjhnbGR4T3JCK1pPVVgyT0hZOFZ0UDE5Q0k5Snc5SnpFdjBGQ1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY1MDYzCWZpbGU6Q2xhdWRlVXNhZ2VUcmFja2VyXzEuMS4yX3g2NC1zZXR1cC5leGUKQWxjQ25pdUZZS3JRMUpjYWthVmdUNHNXdXJaV3hMSExtZzNFSThscG5Qb0d4NDhNV1FTSHJnKzZwSFlzSXdIY3pLVFdKYTZCOTk0dHUxUVBFaUVNQkE9PQo=",
+      "url": "https://github.com/RedBilled/releases/releases/download/claudeusagetracker-v1.1.2/ClaudeUsageTracker_1.1.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTFh5Wml2TEtPemc2MVh1Y1Z1UGlCSkNocG1nOHNPblZjeG9UUUdjdmlhY2hnY0tFNk5Db0xYVldpcFU1Vi9rSmZOUUdDM29lYUx3V2lGY0pYY0NJZ3ROdml3dUZwN1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM1OTM0CWZpbGU6Q2xhdWRlVXNhZ2VUcmFja2VyXzEuMS4xX3g2NC1zZXR1cC5leGUKNVJYMXdrQ3VNYnRqNGc0bEppZ2NPVzlRQ2pzWUxVeWI0NngyaEFIb3dvRmp6QkJRQ2FMNEI1UDlSSFRaeGdNMjNWbVY3N2UyLytEbGFubUhWa1pIRHc9PQo=",
-      "url": "https://github.com/RedBilled/releases/releases/download/claudeusagetracker-v1.1.1/ClaudeUsageTracker_1.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTFh5Wml2TEtPems0bmwvbmlVbmVXYUF5ZzZMdm1FODd4cFVCMnY5cS9hUzJBL0VYcGgyUUJXbS84MjhnbGR4T3JCK1pPVVgyT0hZOFZ0UDE5Q0k5Snc5SnpFdjBGQ1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY1MDYzCWZpbGU6Q2xhdWRlVXNhZ2VUcmFja2VyXzEuMS4yX3g2NC1zZXR1cC5leGUKQWxjQ25pdUZZS3JRMUpjYWthVmdUNHNXdXJaV3hMSExtZzNFSThscG5Qb0d4NDhNV1FTSHJnKzZwSFlzSXdIY3pLVFdKYTZCOTk0dHUxUVBFaUVNQkE9PQo=",
+      "url": "https://github.com/RedBilled/releases/releases/download/claudeusagetracker-v1.1.2/ClaudeUsageTracker_1.1.2_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTFh5Wml2TEtPemhmd2lQMkpyenl0QUUzZFJYYkJWaEhKKytrVW5JWmloR0ZubXhJMUM1R1YyQ3d5eHcrVXlNekVQYVJYdGlpcXBNYllyaXExckVzaVFaOTgxemN2a3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM1OTM0CWZpbGU6Q2xhdWRlVXNhZ2VUcmFja2VyXzEuMS4xX3g2NF9lbi1VUy5tc2kKMkRJaW9OdkgxMTRRKzd2dmZuNVZzdFlWWFQvN2Z6c1huU3hFNmxGK0pDUXVEY1pDSkNNN01oK0tCR1NIdDFYQjAveVN2elBjZWo1a0JDNjFkTlRERFE9PQo=",
-      "url": "https://github.com/RedBilled/releases/releases/download/claudeusagetracker-v1.1.1/ClaudeUsageTracker_1.1.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTFh5Wml2TEtPem9mMk9LemxVdjBZQXUyZHFFaFYwY1dEQXpYekJrYmY3K3RldnNpVXY5SEtUZW9MUW4xM09McVBxY0FZdXNDN0twTFpZZnVnaitSMlVjTm9xWDY1d1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY1MDYzCWZpbGU6Q2xhdWRlVXNhZ2VUcmFja2VyXzEuMS4yX3g2NF9lbi1VUy5tc2kKUE1XUDdHT3JWbWFkTFNnc1dhQUg5ajFyeSs5a0NmSUZjN0FUNmNqM1crdWFua3hvSTFnNEpqMXhLcnVDN21vR2xGMHJkNHFSWUlwM0gvQmdTRkN1QVE9PQo=",
+      "url": "https://github.com/RedBilled/releases/releases/download/claudeusagetracker-v1.1.2/ClaudeUsageTracker_1.1.2_x64_en-US.msi"
     }
   }
 }
