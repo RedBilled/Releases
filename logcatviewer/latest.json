@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "notes": "LogcatViewer v1.1.1",
-  "pub_date": "2026-12-24T15:45:33Z",
+  "version": "1.1.2",
+  "notes": "LogcatViewer v1.1.2",
+  "pub_date": "2026-12-25T12:01:31Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmxzM3lEUFlGbUhNMWpvSFg0ZWt6eiszSWFOK1dTdWhyNXFmcXFaTG5haG1VQjd5MUVQWmdTbWZGRzczWUhHaWxGbEJ3Vk9jN0FhNWJuODFsTmlXZHUySEpKY1M4ZlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTI3MTI3CWZpbGU6TG9nY2F0Vmlld2VyXzEuMS4xX3g2NC1zZXR1cC5leGUKMC9mZkZobmdaWC9sNjZSNW5OOXRldGFBNE1seTlaRjJ1eVlzYWdPUTFCVGpodk9MSlNJbVJDR0hLcW5WOXIzdXlpRERkMmVBL2J4YlBnMVZsdm1kQVE9PQo=",
-      "url": "https://github.com/RedBilled/releases/releases/download/logcatviewer-v1.1.1/LogcatViewer_1.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmxzM3lEUFlGbVArUmVCS2FHU29sakFtVm5EVktXU1RvS2tNSEZ2cEVFU3grblpsV29jbkRrclFNdnNzdEFSRWx4b1lGYmVPcEpRTy9sWSt3SFhoaVhneExhL2pCT1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg3NTk1CWZpbGU6TG9nY2F0Vmlld2VyXzEuMS4yX3g2NC1zZXR1cC5leGUKdzg3OWN5UWJVMjF6RXE1WGxmNTFIenZSNnI5ekpqak0wN2F6enNsVStxK0x4UXExcFJJazlrNkVOdnVZYTZJcVhQWUF1ZVAxTWc0RVEzSU9IM3RBREE9PQo=",
+      "url": "https://github.com/RedBilled/releases/releases/download/logcatviewer-v1.1.2/LogcatViewer_1.1.2_x64-setup.exe"
     }
   }
 }
