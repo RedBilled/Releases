@@ -1,11 +1,19 @@
 {
-    "version":  "0.7.7",
-    "notes":  "### Ajouté\n\n- **Produit jamais acheté.** Scanner (ou saisir) un code-barres jamais acheté ouvre sa fiche : photo, Nutri-Score, Eco-Score, Nova, détail et prix national d\u0027après Open Food Facts et Open Prices. Depuis la barre de recherche de l\u0027écran Produit, un code scanné ouvre la fiche d\u0027office.\n- **Courses, changer l\u0027enseigne d\u0027un article (D45).** Au téléphone, le mode « Modifier » permet de ranger un article sous une autre enseigne ou au Marché ; un article déjà présent dans la cible voit sa quantité augmenter, avec « Annuler ».\n\n### Modifié\n\n- **Ticket de caisse au téléphone.** Les lignes sont empilées à la place du tableau, qui défilait de côté.\n- **Clic droit.** Le menu contextuel de la webview n\u0027apparaît plus, sauf dans les champs de saisie.",
-    "pub_date":  "2026-12-15T14:10:11Z",
+    "version":  "0.8.0",
+    "notes":  "### Ajouté\n\n- **Cartalyz sur Mac.** Une seule application pour les Mac Apple Silicon et Intel, à partir de macOS 12 : mêmes écrans, mêmes tickets PDF, photos de tickets lues sur l\u0027appareil, réception par mail, synchronisation et mise à jour automatique. Les mots de passe et la clé du foyer sont dans le Trousseau du Mac. Au premier lancement, macOS demande une autorisation : Réglages Système › Confidentialité et sécurité › « Ouvrir quand même ».\n\n### Modifié\n\n- **Téléphone, nouveau design « Ticket ».** Barre d\u0027onglets avec Scanner au milieu, tableau de bord refait, fiche produit avec la photo à côté du nom.\n- **Téléphone, vrais composants de smartphone.** La période, les filtres et les fenêtres s\u0027ouvrent en feuille depuis le bas ; les tableaux deviennent des listes ; les lignes de Réglages, les derniers achats et les alertes de prix se touchent en entier.\n- **Téléphone, textes.** Ils ne parlent plus de webcam, de douchette ni de Windows.",
+    "pub_date":  "2027-01-01T15:32:21Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUDZDNVBpMVliRmlKVGl1VUsreU9DbG5vZjkzTTV4STdOdGRoS1o5Z2pTNnEvenh5YUJ4L1RTdjJyQ1d3d2xoVDYzRFFMSkRmWFJXWDF2bDQ0M0pUVGRrc29mRzlNUUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQzNzIwCWZpbGU6Q2FydGFseXpfMC43LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43CnJmUzBlNnhyeWk0RzRKc3NlZEpHamR2TWIvdXppSk1ZWmgxMCtYQVVpWU5Gd0ZGVjFTdmtkVzNlMEhNc0wyWVZvSzhKZisvczNjeHlEcmxXVitlUENBPT0K",
-                                             "url":  "https://github.com/RedBilled/Releases/releases/download/cartalyz-v0.7.7/Cartalyz_0.7.7_x64-setup.exe"
-                                         }
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUDZDNVBpMVliRmtkNEF3WGt0VmJRa2tFbmZnWWVLb0pIN1dDOXcwRkxlMHVwNzRYOHVlREdabDQ5Lzd4Z2tYeDJBUkpYRUJhc3p6SE1wSndXOHBEOEF1K0JyQ2NRY2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3NDk3CWZpbGU6Q2FydGFseXpfMC44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4wCldVRXoycjNwVDE1aFdMWnZjVmRLdXpNcDJ3WDQ2YURDQkJtanRwQVI4bGtRMGNDSzdYcXhzUVpZZ2w0RTZKMVBYdEVYVTNCTllNS2dhNjNFV1p5ZUFBPT0K",
+                                             "url":  "https://github.com/RedBilled/Releases/releases/download/cartalyz-v0.8.0/Cartalyz_0.8.0_x64-setup.exe"
+                                         },
+                      "darwin-aarch64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUDZDNVBpMVliRm1LS1dQTXVxdzBJU3hWNy9SRlZyUkwzZGdNeXdOdXVycFBTOEphQUQyT3ZOK20yZklBMEE2WjNuNmVSVTVnUGsvQUVwTEVDeHpCQzFOSUxhMERMSWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3NDk4CWZpbGU6Q2FydGFseXouYXBwLnRhci5negoxbkJuZnliaVZTVUdlUElQM01lRW1LeDBEdkNUc1BkRUtLREFUUlY1UThzVEl4T2JpcWpNUm1jNjJ1QnNUcm94K1VnWEFncXFZQVkxQXp0VXR2U1ZBZz09Cg==",
+                                             "url":  "https://github.com/RedBilled/Releases/releases/download/cartalyz-v0.8.0/Cartalyz.app.tar.gz"
+                                         },
+                      "darwin-x86_64":  {
+                                            "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUDZDNVBpMVliRm1LS1dQTXVxdzBJU3hWNy9SRlZyUkwzZGdNeXdOdXVycFBTOEphQUQyT3ZOK20yZklBMEE2WjNuNmVSVTVnUGsvQUVwTEVDeHpCQzFOSUxhMERMSWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3NDk4CWZpbGU6Q2FydGFseXouYXBwLnRhci5negoxbkJuZnliaVZTVUdlUElQM01lRW1LeDBEdkNUc1BkRUtLREFUUlY1UThzVEl4T2JpcWpNUm1jNjJ1QnNUcm94K1VnWEFncXFZQVkxQXp0VXR2U1ZBZz09Cg==",
+                                            "url":  "https://github.com/RedBilled/Releases/releases/download/cartalyz-v0.8.0/Cartalyz.app.tar.gz"
+                                        }
                   }
 }
