@@ -1,11 +1,19 @@
 {
   "version": "2.1.0",
   "notes": "SCTB v2.1.0",
-  "pub_date": "2027-01-02T08:57:04Z",
+  "pub_date": "2027-01-02T09:08:45Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYzdnb1BsSm1TUTc3cFhYd2lrZ01ScUpHdGNKSnhrbW1Ucm1odTdlb2d2Qzh3Z0JCeTFMYytpNmFOWVJsZjdJN20yRmdaU0l5UENzYURlQUpqRktzQkRJNkJSd1NINUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgwMjIzCWZpbGU6U0NUQl8yLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjAKWXYwdzJBNWx2TXY0Q3M0TlRtV2h5SFYzWHc2aWh3c2dNQzlFa1dNTzlxa0FoRWt5SzFFaGFqZDJ6OXRPS0JBcS9nREw5R3luazJ2SUJMSjhHVFNjQUE9PQo=",
       "url": "https://github.com/RedBilled/Releases/releases/download/sctb-v2.1.0/SCTB_2.1.0_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYzdnb1BsSm1TUTRpL0VJUDVMWWU5VHJieTA5OVBwa1lRblJHcFJpMnVhUCsvQ0FhY1I1VFVUUTQ1ZGZ2enBtTkVDeGtQKzBVUFdsMzducW84SWVqT2o3YTk0clBkSlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgwOTI1CWZpbGU6U0NUQi5hcHAudGFyLmd6CXZlcnNpb246Mi4xLjAKUnhXRDNlekpwd0YzZHdYeXBHbGFpeEdPcWI0UHljcXI4QmphMlRONGlZUi9sZnpIOGRUdm4yY01IV1V1MDhxUDFvV1VJdURPOWdIM2VTNVNMK1pWQUE9PQo=",
+      "url": "https://github.com/RedBilled/Releases/releases/download/sctb-v2.1.0/SCTB.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYzdnb1BsSm1TUTRpL0VJUDVMWWU5VHJieTA5OVBwa1lRblJHcFJpMnVhUCsvQ0FhY1I1VFVUUTQ1ZGZ2enBtTkVDeGtQKzBVUFdsMzducW84SWVqT2o3YTk0clBkSlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgwOTI1CWZpbGU6U0NUQi5hcHAudGFyLmd6CXZlcnNpb246Mi4xLjAKUnhXRDNlekpwd0YzZHdYeXBHbGFpeEdPcWI0UHljcXI4QmphMlRONGlZUi9sZnpIOGRUdm4yY01IV1V1MDhxUDFvV1VJdURPOWdIM2VTNVNMK1pWQUE9PQo=",
+      "url": "https://github.com/RedBilled/Releases/releases/download/sctb-v2.1.0/SCTB.app.tar.gz"
     }
   }
 }

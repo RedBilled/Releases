@@ -1,15 +1,15 @@
 {
-  "version": "2.0.5",
-  "notes": "SCTB v2.0.5",
-  "pub_date": "2026-11-12T12:39:33Z",
+  "version": "2.1.0",
+  "notes": "SCTB v2.1.0",
+  "pub_date": "2027-01-02T09:08:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYzdnb1BsSm1TUThCS21od2l2OHluRkFEelY2UzNwakRVYzQxQXdwby9OODB1M2djbTdGNVhrUkVGUTJCVk5XMTUvZVVnUDExM2N1RG1ZZVBOR1dwaUdtdVpEMFhCVVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDg3MTczCWZpbGU6U0NUQi5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjUKaEV5QUF3U3dhQytIRW9LSkJYQ1gwT1RxcHRXejZjNDl4U09aZnd5aWxxWWNMeThEUHBnOWk5dVkrQWtxKzJGZ1BrVEJZOFFPQUw2UFlGTHhzMmw4QWc9PQo=",
-      "url": "https://github.com/RedBilled/Releases/releases/download/sctb-v2.0.5/SCTB.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYzdnb1BsSm1TUTRpL0VJUDVMWWU5VHJieTA5OVBwa1lRblJHcFJpMnVhUCsvQ0FhY1I1VFVUUTQ1ZGZ2enBtTkVDeGtQKzBVUFdsMzducW84SWVqT2o3YTk0clBkSlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgwOTI1CWZpbGU6U0NUQi5hcHAudGFyLmd6CXZlcnNpb246Mi4xLjAKUnhXRDNlekpwd0YzZHdYeXBHbGFpeEdPcWI0UHljcXI4QmphMlRONGlZUi9sZnpIOGRUdm4yY01IV1V1MDhxUDFvV1VJdURPOWdIM2VTNVNMK1pWQUE9PQo=",
+      "url": "https://github.com/RedBilled/Releases/releases/download/sctb-v2.1.0/SCTB.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYzdnb1BsSm1TUThCS21od2l2OHluRkFEelY2UzNwakRVYzQxQXdwby9OODB1M2djbTdGNVhrUkVGUTJCVk5XMTUvZVVnUDExM2N1RG1ZZVBOR1dwaUdtdVpEMFhCVVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDg3MTczCWZpbGU6U0NUQi5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjUKaEV5QUF3U3dhQytIRW9LSkJYQ1gwT1RxcHRXejZjNDl4U09aZnd5aWxxWWNMeThEUHBnOWk5dVkrQWtxKzJGZ1BrVEJZOFFPQUw2UFlGTHhzMmw4QWc9PQo=",
-      "url": "https://github.com/RedBilled/Releases/releases/download/sctb-v2.0.5/SCTB.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYzdnb1BsSm1TUTRpL0VJUDVMWWU5VHJieTA5OVBwa1lRblJHcFJpMnVhUCsvQ0FhY1I1VFVUUTQ1ZGZ2enBtTkVDeGtQKzBVUFdsMzducW84SWVqT2o3YTk0clBkSlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgwOTI1CWZpbGU6U0NUQi5hcHAudGFyLmd6CXZlcnNpb246Mi4xLjAKUnhXRDNlekpwd0YzZHdYeXBHbGFpeEdPcWI0UHljcXI4QmphMlRONGlZUi9sZnpIOGRUdm4yY01IV1V1MDhxUDFvV1VJdURPOWdIM2VTNVNMK1pWQUE9PQo=",
+      "url": "https://github.com/RedBilled/Releases/releases/download/sctb-v2.1.0/SCTB.app.tar.gz"
     }
   }
 }
