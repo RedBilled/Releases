@@ -1,27 +1,27 @@
 {
-  "version": "0.1.2",
-  "notes": "### Modifié\n\n- **Menu sur grand écran.** Sur ordinateur, le menu est une colonne à gauche : la cave et son plan, quoi ouvrir, le journal, le bilan, les rappels, l'inventaire, les cavistes, la carte, le partage et les fichiers s'ouvrent directement. « Plus » reste sur téléphone.",
-  "pub_date": "2027-01-01T16:23:23Z",
+  "version": "0.1.3",
+  "notes": "### Ajouté\n\n- **Ce que raconte chaque bouteille.** Sur la fiche d'un vin, touche une ligne de « Où les trouver » pour noter ou corriger « offert par », « réservé pour », « à boire avec » et une note libre.\n- **Réserver pour quelqu'un**, avec ou sans occasion. À l'ouverture, le repas et les convives sont déjà remplis.\n- **Déjà sorties.** La fiche montre quand et avec qui les bouteilles ont été bues ou à qui elles ont été offertes ; une touche corrige.\n\n### Modifié\n\n- Quand des bouteilles d'un même vin diffèrent, « Sortir une bouteille » demande laquelle et propose d'abord une bouteille sans mention.\n\n### Installation\n\n- **Partage familial.** Mets à jour tous les appareils du foyer : un appareil resté sur une version plus ancienne ne reçoit plus les changements des autres tant qu'il n'est pas à jour.",
+  "pub_date": "2027-01-02T08:23:03Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVk3SlJTRkhUaUVOUEhZZE04WHRPa3FPUzFIOTgrVm12eWJ4UHV1M1Z5S0FURGl0REpvTzJzUE43d0F4Z0N0Sy9VM0lFaDhiSGJ6RDZuMXJzYVc2cmRHZHN0V2trand3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIwMTY2CWZpbGU6Q2xheWV0dGVfMC4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yCjAxZHZIcUdZMzA1NklRYTgxTFRyNFc0OCsvdTlDeEtSZEZJaUVpUElFanZ4UGloTFhOZmU0N1kwaUloSnFzU29SbGZRSXltdmJYeXpHa241RXlMNkJBPT0K",
-      "url": "https://github.com/RedBilled/Releases/releases/download/clayette-v0.1.2/Clayette_0.1.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVk3SlJTRkhUaURGRGhJdHNUZ3I2S3k1aDhIWmplUlpMTkpBWWdjZVVFdVRya0xCOE5XUzJQN2pFTkdOQnhxejQ1OC9LM3pWMWRRa0R2S0FKQ1dmUXNra05pWHBkeUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc3ODAxCWZpbGU6Q2xheWV0dGVfMC4xLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zCk42T2lLZnVKZE5yeENNMkEzVFo4V3BLR3NySDVhaDNMNXhvN0h6d0xWNWN3eFFEaE1tdzdaUEtpdFB6Q1RDTGxpRXZjUy93eXdIcEdYVDRoOXhOaUJ3PT0K",
+      "url": "https://github.com/RedBilled/Releases/releases/download/clayette-v0.1.3/Clayette_0.1.3_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVk3SlJTRkhUaUVOUEhZZE04WHRPa3FPUzFIOTgrVm12eWJ4UHV1M1Z5S0FURGl0REpvTzJzUE43d0F4Z0N0Sy9VM0lFaDhiSGJ6RDZuMXJzYVc2cmRHZHN0V2trand3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIwMTY2CWZpbGU6Q2xheWV0dGVfMC4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yCjAxZHZIcUdZMzA1NklRYTgxTFRyNFc0OCsvdTlDeEtSZEZJaUVpUElFanZ4UGloTFhOZmU0N1kwaUloSnFzU29SbGZRSXltdmJYeXpHa241RXlMNkJBPT0K",
-      "url": "https://github.com/RedBilled/Releases/releases/download/clayette-v0.1.2/Clayette_0.1.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVk3SlJTRkhUaURGRGhJdHNUZ3I2S3k1aDhIWmplUlpMTkpBWWdjZVVFdVRya0xCOE5XUzJQN2pFTkdOQnhxejQ1OC9LM3pWMWRRa0R2S0FKQ1dmUXNra05pWHBkeUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc3ODAxCWZpbGU6Q2xheWV0dGVfMC4xLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zCk42T2lLZnVKZE5yeENNMkEzVFo4V3BLR3NySDVhaDNMNXhvN0h6d0xWNWN3eFFEaE1tdzdaUEtpdFB6Q1RDTGxpRXZjUy93eXdIcEdYVDRoOXhOaUJ3PT0K",
+      "url": "https://github.com/RedBilled/Releases/releases/download/clayette-v0.1.3/Clayette_0.1.3_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVk3SlJTRkhUaVBSbVZKZ3BjVVY0cWJ2Q0ZZSkgvQTVFQVJwaFlFOEw3WDhFLzY1YTFnNDkwMm9mQ05wellyQ0VlSXdhdERkNTExZHFqQTIwaFlDRHpjakYrcldPUUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIwMTY2CWZpbGU6Q2xheWV0dGVfMC4xLjJfeDY0X2ZyLUZSLm1zaQl2ZXJzaW9uOjAuMS4yClR2OGZ3ZzZyUTNvdFp0ejJkUjVBd1pKbGhaa294b3RkdVVFSVdXWVJxdFJ2Y0Y2RFB2ZUdkSlFvUEQvUmNqS2crbHdmc1FCVTllc1FEUzNEa0NyMERnPT0K",
-      "url": "https://github.com/RedBilled/Releases/releases/download/clayette-v0.1.2/Clayette_0.1.2_x64_fr-FR.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVk3SlJTRkhUaURpL3d3YUlpSnFoM0V1N0I5a2hGT3QrN1REQUNXUUhRTnFuaFByeDJSNERRL3BPVmNHdzFzVStyV3RtbXZrQXJVb0ZBWUpJRkpMcFo4SDc2ZEJKMndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc3ODAxCWZpbGU6Q2xheWV0dGVfMC4xLjNfeDY0X2ZyLUZSLm1zaQl2ZXJzaW9uOjAuMS4zCmdOdmhXdExtZGVvbk5yR2VVelVPTFErYzZGT2FjQk0xUkFiZEdKMDR4bU9QNlV0OHYvMnQ2cE1QYUU0Q2hlVjhlL1hOYUNNcDc1U3VxNGZ2M2tOekFRPT0K",
+      "url": "https://github.com/RedBilled/Releases/releases/download/clayette-v0.1.3/Clayette_0.1.3_x64_fr-FR.msi"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVk3SlJTRkhUaVBlak1xelVYUXY3UERNNHNCRFpLWVJtdlRxZlRRUW00S0FyUXJ2cURuY2IycFI1OWUxUUJ2aW5oWXlTUzVIV2xKbEFBall1T2RHbkNrREg4YWhLS0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIwMTkxCWZpbGU6Q2xheWV0dGUuYXBwLnRhci5nego1TDZxVjNTK1h0NGRyS0I2VWxDcElQOC8yT2s1SjJkN3FHa2tQS1dwR2hRZkU0VGtLelFma05IbE9BZDhSWDZBQUt3L00zeEgxZHdSSGpGM2hRZ0tCZz09Cg==",
-      "url": "https://github.com/RedBilled/Releases/releases/download/clayette-v0.1.2/Clayette.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVk3SlJTRkhUaUVlcDF1T0FjM0lWeGl4MXl6Tk1HN0U5QVp1VlBSZnJNaDFSTktYVCs3bHErVXJ6WWRSUEtGUnV5VE1ZZ2cySkx6a2pzTkNGSG5WUEU2QmUwK0FvMHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc3NDQ2CWZpbGU6Q2xheWV0dGUuYXBwLnRhci5negp6L1JRc1R4bjdkdzhWc1Npc2o3SlpaSXAvM0dNUkxuUGttZEJjOUtDOEN0dk93MmtrbkJuT1NUMVIvOFBPa0p3SW54U1FaRnNoVlZ1czRKKzhsS25BQT09Cg==",
+      "url": "https://github.com/RedBilled/Releases/releases/download/clayette-v0.1.3/Clayette.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVk3SlJTRkhUaVBlak1xelVYUXY3UERNNHNCRFpLWVJtdlRxZlRRUW00S0FyUXJ2cURuY2IycFI1OWUxUUJ2aW5oWXlTUzVIV2xKbEFBall1T2RHbkNrREg4YWhLS0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIwMTkxCWZpbGU6Q2xheWV0dGUuYXBwLnRhci5nego1TDZxVjNTK1h0NGRyS0I2VWxDcElQOC8yT2s1SjJkN3FHa2tQS1dwR2hRZkU0VGtLelFma05IbE9BZDhSWDZBQUt3L00zeEgxZHdSSGpGM2hRZ0tCZz09Cg==",
-      "url": "https://github.com/RedBilled/Releases/releases/download/clayette-v0.1.2/Clayette.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVk3SlJTRkhUaUVlcDF1T0FjM0lWeGl4MXl6Tk1HN0U5QVp1VlBSZnJNaDFSTktYVCs3bHErVXJ6WWRSUEtGUnV5VE1ZZ2cySkx6a2pzTkNGSG5WUEU2QmUwK0FvMHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc3NDQ2CWZpbGU6Q2xheWV0dGUuYXBwLnRhci5negp6L1JRc1R4bjdkdzhWc1Npc2o3SlpaSXAvM0dNUkxuUGttZEJjOUtDOEN0dk93MmtrbkJuT1NUMVIvOFBPa0p3SW54U1FaRnNoVlZ1czRKKzhsS25BQT09Cg==",
+      "url": "https://github.com/RedBilled/Releases/releases/download/clayette-v0.1.3/Clayette.app.tar.gz"
     }
   }
 }
