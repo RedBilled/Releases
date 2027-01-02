@@ -1,19 +1,27 @@
 {
-  "version": "0.1.2",
-  "notes": "- **Qui lit ?** : à plusieurs, Tranchefile demande au lancement qui lit.\n- **Pastille de lecteur** : une couleur et un logo par personne, réglables dans les réglages, affichés en bas du menu.\n- En partage du foyer, mettez à jour tous les appareils : un appareil resté sur une version antérieure ne reçoit plus les changements.",
-  "pub_date": "2027-01-01T22:12:48Z",
+  "version": "0.1.3",
+  "notes": "- **Version Mac** (Apple Silicon et Intel, macOS 11 ou plus récent), avec mise à jour automatique. Sans certificat\n  Apple : au premier lancement, autorisez-la dans Réglages Système > Confidentialité et sécurité.\n- Sur Mac, le rappel du soir n’est pas encore disponible.",
+  "pub_date": "2027-01-02T08:12:21Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZW8xcmlXSHlYSDBMVEVwK09kRzlOQUhaVzc4UzJIY2dWQ3F3dVdLaFV3RjNBQjZiY3NtTGwrTkJ6MWtyN1NmbEdWcFpiQXh5OXFlcFRGVEZHSytYUHFISG50ZGFHUWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQxMjU2CWZpbGU6VHJhbmNoZWZpbGVfMC4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yCnBrK25RSTExdTNVN1dnTWxLN0VBTkhabWVUbCtZUmo3M2xrakwrTGY3cDhWbmNlTWJuZ2lYQ0JqYnJwci9NdXFYOEFvQkZRZHFEWHZhR2dVZEd5Q0FBPT0K",
-      "url": "https://github.com/RedBilled/Releases/releases/download/tranchefile-v0.1.2/Tranchefile_0.1.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZW8xcmlXSHlYSHlPZWpJZXRSVk0vcjAyaFd6K3p6eURoNklLR1V4V2xLTWN6QXprTlF0d2JuK2d0RC9kMVlBNEFucHVZaGFtMXo0K1crN1JDcHAzbEJWU0x0Vng3V1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc2NTUxCWZpbGU6VHJhbmNoZWZpbGVfMC4xLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zCjVhREJIaFNQK3VteEk2V2RDczMrN0FSbEpyNXJvdmo1cjNjbjIwQ0grWUdJeDh4Uzc3b3hQVXdnL2xQeEd1QVVmcVYxTk5aUDhjMjdET3lWQStBTENBPT0K",
+      "url": "https://github.com/RedBilled/Releases/releases/download/tranchefile-v0.1.3/Tranchefile_0.1.3_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZW8xcmlXSHlYSDBMVEVwK09kRzlOQUhaVzc4UzJIY2dWQ3F3dVdLaFV3RjNBQjZiY3NtTGwrTkJ6MWtyN1NmbEdWcFpiQXh5OXFlcFRGVEZHSytYUHFISG50ZGFHUWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQxMjU2CWZpbGU6VHJhbmNoZWZpbGVfMC4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yCnBrK25RSTExdTNVN1dnTWxLN0VBTkhabWVUbCtZUmo3M2xrakwrTGY3cDhWbmNlTWJuZ2lYQ0JqYnJwci9NdXFYOEFvQkZRZHFEWHZhR2dVZEd5Q0FBPT0K",
-      "url": "https://github.com/RedBilled/Releases/releases/download/tranchefile-v0.1.2/Tranchefile_0.1.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZW8xcmlXSHlYSHlPZWpJZXRSVk0vcjAyaFd6K3p6eURoNklLR1V4V2xLTWN6QXprTlF0d2JuK2d0RC9kMVlBNEFucHVZaGFtMXo0K1crN1JDcHAzbEJWU0x0Vng3V1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc2NTUxCWZpbGU6VHJhbmNoZWZpbGVfMC4xLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zCjVhREJIaFNQK3VteEk2V2RDczMrN0FSbEpyNXJvdmo1cjNjbjIwQ0grWUdJeDh4Uzc3b3hQVXdnL2xQeEd1QVVmcVYxTk5aUDhjMjdET3lWQStBTENBPT0K",
+      "url": "https://github.com/RedBilled/Releases/releases/download/tranchefile-v0.1.3/Tranchefile_0.1.3_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZW8xcmlXSHlYSHgwUzFWR3B4ckw1NU5NT3F0WHRSUlVwdTRNalVnRmJic0czZHBBNVFmaE5udXVyc0hxUDhwbFBHM1F2L0xtSm5lS1lqbGhlcTVTRnBkQjZwaWFVeWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQxMjU2CWZpbGU6VHJhbmNoZWZpbGVfMC4xLjJfeDY0X2ZyLUZSLm1zaQl2ZXJzaW9uOjAuMS4yCjl4UkhYRWx5b2drVlJrYSt1RFNZVFpyQVdTZjA0NWo3dUJrbi9jQXAyNTE0YXNvczRQNGViTEo2M29SMnFWV1h1TXRET0pDRUEzVkgrUWJIR0xYbkJRPT0K",
-      "url": "https://github.com/RedBilled/Releases/releases/download/tranchefile-v0.1.2/Tranchefile_0.1.2_x64_fr-FR.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZW8xcmlXSHlYSCtZYk9qc0xzNFBxZG5ULzdHZHRrYmVmWnV5VHdmSlpUWW1sS3ZlSHVMSHV3alRrc3BDdXlnU2NIcXpnVit2d1hXVG9nNm5qekRJbXl3OFBXd0xQOUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc2NTUxCWZpbGU6VHJhbmNoZWZpbGVfMC4xLjNfeDY0X2ZyLUZSLm1zaQl2ZXJzaW9uOjAuMS4zCmhHbEZmNmx5R25yZUplZXFobzRUdURwZTZkNysyYlJnNCtIYzNWT3pNK1djdjJRWFEwOEp3Q2xsRjVsbFlJeXVjNStBdDQ4UFJ3V0pNeGRZZVl4NEFRPT0K",
+      "url": "https://github.com/RedBilled/Releases/releases/download/tranchefile-v0.1.3/Tranchefile_0.1.3_x64_fr-FR.msi"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZW8xcmlXSHlYSDJWeE5HRExFR2xaRGJ3MzJYRVlGWmJHOGc4K3VMQUFZK05TTlZ1VnRaU1Y4SkJjRXFITXlEOXRRZ2kxazJGb3JKNnVsRjNaWk8rY2lxYW40SlRGWEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQyMTgzCWZpbGU6VHJhbmNoZWZpbGUuYXBwLnRhci5negorV3gwbEFxQnlwMWRuVFJ0c2xqSkkvNjQ3ZkZURm9td3VZOStYaGg3ZnFNM0NSdW9saHMrTjhXY1ZRRVU0OGFtWFg5NHZXZVBSMm81NHRuOTFlWVlEdz09Cg==",
+      "url": "https://github.com/RedBilled/Releases/releases/download/tranchefile-v0.1.3/Tranchefile.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZW8xcmlXSHlYSDJWeE5HRExFR2xaRGJ3MzJYRVlGWmJHOGc4K3VMQUFZK05TTlZ1VnRaU1Y4SkJjRXFITXlEOXRRZ2kxazJGb3JKNnVsRjNaWk8rY2lxYW40SlRGWEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQyMTgzCWZpbGU6VHJhbmNoZWZpbGUuYXBwLnRhci5negorV3gwbEFxQnlwMWRuVFJ0c2xqSkkvNjQ3ZkZURm9td3VZOStYaGg3ZnFNM0NSdW9saHMrTjhXY1ZRRVU0OGFtWFg5NHZXZVBSMm81NHRuOTFlWVlEdz09Cg==",
+      "url": "https://github.com/RedBilled/Releases/releases/download/tranchefile-v0.1.3/Tranchefile.app.tar.gz"
     }
   }
 }
